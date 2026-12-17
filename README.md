@@ -2,7 +2,7 @@
 
 # Tuba Khan
 
-<a href="https://github.com/tubakhxn"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&height=32&lines=Computer+Vision+%C2%B7+Full+Stack+%C2%B7+AI;Building+things+that+see;Open+to+opportunities" alt="Computer Vision · Full Stack · AI" /></a>
+<a href="https://github.com/tubakhxn"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&height=32&lines=Computer+Vision+%2B+Full+Stack+%2B+AI;Building+things+that+see;Open+to+opportunities" alt="Computer Vision + Full Stack + AI" /></a>
 
 <br />
 
